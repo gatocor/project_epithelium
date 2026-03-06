@@ -1,0 +1,20 @@
+name = "ProjectEpithelium"
+uuid = "e8f2a1b3-4c5d-6e7f-8a9b-0c1d2e3f4a5b"
+
+[deps]
+Accessors = "7d9f7c33-5ae7-4f3b-8dc6-eff91059b697"
+Atomix = "a9b6321e-bd34-4604-b9c9-b65b8de01458"
+BenchmarkTools = "6e4b80f9-dd63-53aa-95a3-0cdb28fa8baf"
+CairoMakie = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
+CellBasedModels = "388cb286-f2b1-4654-a3bb-2e137a39c658"
+ColorTypes = "3da002f7-5984-5a60-b8a6-cbb66c0b333f"
+DiffEqNoiseProcess = "77a26b50-5914-5dd7-bc55-306e6241c503"
+DifferentialEquations = "0c46a032-eb83-5123-abaf-570d42b7fbaa"
+GLMakie = "e9467ef8-e4e7-5192-8a1a-b1aee30e663a"
+JSON = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
+KernelAbstractions = "63c18a36-062a-441e-b654-da1e3ab1ce7c"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+
+[compat]
+ColorTypes = "0.12.1"
+GLMakie = "0.13.8"
